@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Creator Impersonation Help"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Find places your own photos appear so you can report fake accounts quickly."
